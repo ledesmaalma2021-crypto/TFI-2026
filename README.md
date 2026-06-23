@@ -1,2 +1,12 @@
-# TFI-2026
-TFI-2026-LEDESMA ALMA GUADALUPE
+## Trabajo Intregador Final
+## Integrantes del equipo
+- Alma Guadalupe Ledesma
+
+## Carrera
+Telecomunicaciones
+## Materia
+Programacion
+## Programa Utilizado
+PseInt
+## Descripción
+Breve descripción del TFI.
